@@ -1,7 +1,10 @@
 # Setup repository progetto
-1 - Aggiornare modulo template (non più solo dedicato ai drv, ma anche agli lm (logic modules))
 2 - Sviluppare le interfacce di interazione standard dei moduli drv e lm (Set, Get, Process, etc..) + Aggiornare il modulo template
-3 - Sviluppare LM_Hw_Comms -> Logic Module Communications (I/O queues, process and interface configurations per tutti i moduli)
+3 - Sviluppare prototipo di LM_Hw_Comms in-app (qui dentro la repo del drone) -> Logic Module Communications (I/O queues, process and interface configurations per tutti i moduli)
+    Spostare successivamente come modulo se necessario. 
+    Problema possibile: con code e retry in funzionalità sensibili ai ritardi (eg: giroscopio e accellerometro), le code
+    e meccanismi di retry rischiano di portare a ritardi importanti nella lettura e funzionamento.
+    Se avessi multiinstances per lavorare con più hi2c e dedicare code unicamente a una serie di sensori "critici"?
 4 - Integrare LM_Hw_Comms in tutti i moduli, applicativi e main.c
 5 - Implementare logica multi istanza per il controllo pwm di drv_hwskywalker 
 
