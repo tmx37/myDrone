@@ -1,0 +1,182 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "1eaa4a47-964d-47f3-9c47-75ba66c2fde2")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 15.24 67.31)
+		(size 73.66 48.26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "573b40c0-3b73-475b-995a-cc099c0229e1")
+		(property "Sheetname" "rpi0"
+			(at 15.24 66.5984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rpi0.kicad_sch"
+			(at 15.24 116.1546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "myDrone_main_board"
+				(path "/1eaa4a47-964d-47f3-9c47-75ba66c2fde2"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15.24 120.65)
+		(size 73.66 44.45)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "7dc5d3be-ad28-4009-82bb-d14d1a0e2ed2")
+		(property "Sheetname" "sensors"
+			(at 15.24 119.9384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sensors.kicad_sch"
+			(at 15.24 165.6846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "myDrone_main_board"
+				(path "/1eaa4a47-964d-47f3-9c47-75ba66c2fde2"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 93.98 15.24)
+		(size 72.39 45.72)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "be236d1d-2ef7-4085-9105-ba3830664a7c")
+		(property "Sheetname" "io"
+			(at 93.98 14.5284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "io.kicad_sch"
+			(at 93.98 61.5446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "myDrone_main_board"
+				(path "/1eaa4a47-964d-47f3-9c47-75ba66c2fde2"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15.24 15.24)
+		(size 73.66 45.72)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f022124c-f892-4e54-9b61-4a797c8be195")
+		(property "Sheetname" "stm32h750vb"
+			(at 15.24 14.5284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "stm32h750vb.kicad_sch"
+			(at 15.24 61.5446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "myDrone_main_board"
+				(path "/1eaa4a47-964d-47f3-9c47-75ba66c2fde2"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
