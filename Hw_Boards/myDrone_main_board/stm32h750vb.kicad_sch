@@ -2706,6 +2706,424 @@
 			(embedded_fonts no)
 		)
 	)
+	(global_label "STM32_VREF+"
+		(shape input)
+		(at 57.15 49.53 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "17ef9be8-6dd4-4a00-8c70-10e0bcdd47a4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 40.9811 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "STM_PE10"
+		(shape input)
+		(at 57.15 87.63 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1dc12015-24fe-4a08-97c3-e9d3bc995ec7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.7307 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "STM_PE6"
+		(shape input)
+		(at 57.15 77.47 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3f53f3b0-6c35-4645-8ff0-c8be620d775b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.9402 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "STM_PE4"
+		(shape input)
+		(at 57.15 72.39 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "41c2d727-5488-4f98-a39d-fecaf96323c6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.9402 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "STM_PE13"
+		(shape input)
+		(at 57.15 95.25 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5cf392c7-c70c-4b1d-9310-f3483791ee37")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.7307 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "STM_PE1"
+		(shape input)
+		(at 57.15 64.77 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "65343d44-7cf4-4c70-b135-a8a6e1b8fea6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.9402 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "STM32_RESET"
+		(shape input)
+		(at 57.15 39.37 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "65e2e2e0-b636-42d2-b334-c5867d051c5b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 41.4046 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "STM_PE15"
+		(shape input)
+		(at 57.15 100.33 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "68808ee1-11b9-4749-a4e4-269d48d0e64a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.7307 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "STM_PE8"
+		(shape input)
+		(at 57.15 82.55 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6b42b983-b36b-496c-8b8c-eee7c8d5b7d8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.9402 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "STM_PE9"
+		(shape input)
+		(at 57.15 85.09 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "77c969df-4b55-4517-b7cd-bdd1cd921478")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.9402 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "STM_PE0"
+		(shape input)
+		(at 57.15 62.23 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8a7c08f6-7609-4ed6-83f2-d48afddc714b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.9402 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "STM_PE14"
+		(shape input)
+		(at 57.15 97.79 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "93047a92-796a-4337-ab66-4177bc9a46af")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.7307 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "STM_PE11"
+		(shape input)
+		(at 57.15 90.17 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "963e2576-ee9b-4974-bdcd-c6b365f255c7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.7307 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "STM32_BOOT0"
+		(shape input)
+		(at 57.15 44.45 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "99ced5b9-b7db-4323-ac96-f50f24ad78e5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 41.0416 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "STM_PE5"
+		(shape input)
+		(at 57.15 74.93 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9bcd47ec-3b84-4d53-b5a1-fda2bc41ed5d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.9402 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "STM_PE3"
+		(shape input)
+		(at 57.15 69.85 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b90220e3-2917-4663-b914-f338b47a1359")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.9402 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "STM_PE7"
+		(shape input)
+		(at 57.15 80.01 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c95e4843-57e0-4985-afbc-432c541b0c0a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.9402 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "STM_PE2"
+		(shape input)
+		(at 57.15 67.31 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e620547f-f63a-41f3-8304-15a810460f79")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.9402 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "STM_PE12"
+		(shape input)
+		(at 57.15 92.71 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ebf7631a-a2a0-4d6d-af33-c946f1d16dc3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.7307 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(symbol
 		(lib_id "MCU_ST_STM32H7:STM32H750VBTx")
 		(at 80.01 102.87 0)
