@@ -5,10 +5,10 @@
  *      Author: tmx37
  */
 
-#include "Drv_HWSKYWALKER_Cfg.h"
-#include "Drv_HWSKYWALKER.h"
+#include "Drv_HwSkyWalker_Cfg.h"
+#include "Drv_HwSkyWalker.h"
 
-static Drv_HWSKYWALKER_Config_t mConfigData;
+static Drv_HwSkyWalker_Config_t mConfigData;
 
 GenUtl_Err_t UART_Trasmit_Wrapper(const uint8_t* pData, uint16_t Size, uint32_t Timeout);
 GenUtl_Err_t PWM_Set_Wrapper(uint32_t Value);
@@ -19,7 +19,7 @@ GenUtl_Err_t Drv_HWSKYWALKER_Cfg_Init()
     mConfigData.pfUartTrasmitCB = UART_Trasmit_Wrapper;
     mConfigData.pfSetPwmCB = PWM_Set_Wrapper;
     mConfigData.pfDelayCB = HAL_Delay;
-    ErrCode = Drv_HWSKYWALKER_Init(&mConfigData);
+    ErrCode = Drv_HwSkyWalker_Init(&mConfigData);
     return ErrCode;
 }
 
